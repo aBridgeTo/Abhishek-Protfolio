@@ -28,5 +28,4 @@ All content and styles are in `index.html`:
 
 - Projects: the `#work` section
 - Experience: the `#changelog` section
-- Contact links: the `#contact` block
 - Colors and fonts: the `:root` tokens at the top of the `<style>` block

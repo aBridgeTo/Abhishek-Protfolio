@@ -164,15 +164,6 @@ section{padding:88px 0 0}
 .edu h3{font-size:24px;font-weight:600}
 .edu p{margin:4px 0 0;color:var(--muted)}
 
-/* contact */
-.contact{margin:96px 0 0;background:var(--ink);color:var(--paper);border-radius:24px;padding:56px clamp(24px,5vw,64px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
-.contact h2{font-size:clamp(36px,5vw,60px);font-weight:800;letter-spacing:-.03em}
-.contact p{opacity:.78;margin:16px 0 0;max-width:40ch}
-.contact .lines{display:flex;flex-direction:column;gap:12px}
-.contact .lines a{color:var(--paper);text-decoration:none;font-size:18px;font-weight:600;padding:14px 18px;border:1px solid color-mix(in srgb, var(--paper) 28%, transparent);border-radius:12px;display:flex;justify-content:space-between;gap:12px;overflow-wrap:anywhere}
-.contact .lines a:hover{background:rgba(127,127,127,.15)}
-.contact .lines small{font-family:var(--font-mono);font-size:12px;opacity:.7;font-weight:400}
-
 footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media (max-width:880px){
@@ -182,12 +173,11 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justif
   .facts div:nth-child(n+3){border-top:1px solid var(--rule)}
   .craft{grid-template-columns:1fr}
   .craft article,.craft article:nth-child(even){padding-left:0;border-left:0}
-  .side,.contact{grid-template-columns:1fr}
+  .side{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .log li{grid-template-columns:1fr;gap:10px}
   .navlinks{gap:14px}
-  .contact{border-radius:18px}
 }
 </style>
 </head>
@@ -199,7 +189,6 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justif
       <a href="#work">Work</a>
       <a href="#changelog">Experience</a>
       <a href="#beyond">Beyond work</a>
-      <a href="#contact">Contact</a>
     </div>
   </nav>
 
@@ -210,7 +199,6 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justif
       <p class="lede">I build <strong>mobile apps people use every day</strong>, and lead the teams that ship them. Flutter and Android first, with Angular and Node.js when the product needs a web side.</p>
       <div class="cta">
         <a class="btn primary" href="#work">See my work</a>
-        <a class="btn ghost" href="#contact">Get in touch</a>
       </div>
     </div>
 
@@ -358,7 +346,6 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justif
         <span class="mono">Freelance</span>
         <h3>Available for projects</h3>
         <p>Native Android and iOS, hybrid apps in Flutter or React Native, and full-stack web with Angular and Node.js.</p>
-        <a class="link" href="#contact">Start a conversation →</a>
       </div>
     </div>
   </section>
@@ -372,17 +359,6 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justif
       </div>
     </div>
   </section>
-
-  <div class="contact" id="contact">
-    <div>
-      <h2>Let's build something.</h2>
-      <p>I'm open to senior Flutter and tech lead roles, remote or in Indore, and to freelance mobile and web projects.</p>
-    </div>
-    <div class="lines">
-      <a href="mailto:yabhishek198@gmail.com">yabhishek198@gmail.com <small>Email</small></a>
-      <a href="https://www.youtube.com/@dev_radar">@dev_radar <small>YouTube</small></a>
-    </div>
-  </div>
 
   <footer>
     <span>© 2026 Abhishek Yadav</span>
